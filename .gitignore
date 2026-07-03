@@ -1,0 +1,207 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Misc
+*.pem
+*.log
+
+# Database files (contain sensitive data)
+*.accdb
+*.mdb
+data/*.db
+
+# Python (scripts auxiliares)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pypirc
+
+# Sentry
+.sentryclirc
+
+# Local SSL certs
+certificates/
+
+# Vercel
+.vercel
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Marimo
+.marimo/
+__marimo__/
+
+# Abstra
+.abstra/
+
+# Ruff
+.ruff_cache/
+
+# Mypy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
+
+# Hypothesis
+.hypothesis/
+
+# Tox
+.tox/
+
+# Nox
+.nox/
+
+# Cache
+.cache
+
+# dmypy
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Pytype
+.pytype/
+
+# Cython
+cython_debug/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# PDM
+.pdm-python
+.pdm-build/
+
+# Pixi
+.pixi/
+
+# PEP 582
+__pypackages__/
+
+# Celery
+celerybeat-schedule*
+celerybeat.pid
+
+# Redis
+*.rdb
+*.aof
+*.pid
+
+# RabbitMQ
+mnesia/
+rabbitmq/
+rabbitmq-data/
+
+# ActiveMQ
+activemq-data/
+
+# SageMath
+*.sage.py
+
+# direnv
+.envrc
+
+# Environments
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# mkdocs
+/site
+
+# Temp files
+tempCodeRunnerFile.py
+
+# Coverage
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+*.lcov
+htmlcov/
+nosetests.xml
+
+# Translations
+*.mo
+*.pot
+
+# Django
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask
+instance/
+.webassets-cache
+
+# Scrapy
+.scrapy
+
+# Sphinx
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py

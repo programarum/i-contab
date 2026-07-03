@@ -1,0 +1,1134 @@
+[
+  {
+    "table": "clientes",
+    "columns": [
+      {
+        "name": "id_cliente",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "inactivo",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "nro_casa",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "cedula",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "nombre",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "inquilino",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      },
+      {
+        "name": "ciudad",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 7
+      },
+      {
+        "name": "cdireccion",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 8
+      },
+      {
+        "name": "ctelefono",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 9
+      },
+      {
+        "name": "celular",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 10
+      },
+      {
+        "name": "e_mail",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 11
+      },
+      {
+        "name": "saldo_ini",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 12
+      },
+      {
+        "name": "cuota_ini",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 13
+      },
+      {
+        "name": "mes_anios",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 14
+      },
+      {
+        "name": "dia_anios",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 15
+      },
+      {
+        "name": "fecha_modificacion",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 16
+      }
+    ]
+  },
+  {
+    "table": "cuentas",
+    "columns": [
+      {
+        "name": "id_cuenta",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "descripcion",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "cuenta",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "naturaleza",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      }
+    ]
+  },
+  {
+    "table": "dias_no",
+    "columns": [
+      {
+        "name": "id_dias",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "dia",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      }
+    ]
+  },
+  {
+    "table": "empresa",
+    "columns": [
+      {
+        "name": "Id",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "nit",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "nombre",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "direccion",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "ciudad",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "e_mail",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      },
+      {
+        "name": "gerente",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 7
+      },
+      {
+        "name": "telefono",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 8
+      },
+      {
+        "name": "telefono1",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 9
+      },
+      {
+        "name": "nro_recibo",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 10
+      },
+      {
+        "name": "nro_factur",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 11
+      },
+      {
+        "name": "cuota_mes",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 12
+      },
+      {
+        "name": "cuota_ext",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 13
+      },
+      {
+        "name": "corriente",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 14
+      },
+      {
+        "name": "banco",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 15
+      },
+      {
+        "name": "cuenta",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 16
+      },
+      {
+        "name": "corriente1",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 17
+      },
+      {
+        "name": "banco1",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 18
+      },
+      {
+        "name": "cuenta1",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 19
+      },
+      {
+        "name": "tipo",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 20
+      },
+      {
+        "name": "tipo2",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 21
+      },
+      {
+        "name": "comp_venta",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 22
+      },
+      {
+        "name": "comp_caja",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 23
+      },
+      {
+        "name": "centro",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 24
+      },
+      {
+        "name": "autoriza",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 25
+      },
+      {
+        "name": "comentari1",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 26
+      },
+      {
+        "name": "comentari2",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 27
+      },
+      {
+        "name": "descuento",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 28
+      },
+      {
+        "name": "logo",
+        "type_code": 0,
+        "type_name": "BLOB",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 29
+      },
+      {
+        "name": "fecha",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 30
+      }
+    ]
+  },
+  {
+    "table": "Errores_de_pegado",
+    "columns": [
+      {
+        "name": "F1",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "F2",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "F3",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "F4",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "F5",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "F6",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      },
+      {
+        "name": "F7",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 7
+      },
+      {
+        "name": "F8",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 8
+      },
+      {
+        "name": "F9",
+        "type_code": 0,
+        "type_name": "REAL",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 9
+      }
+    ]
+  },
+  {
+    "table": "facturas",
+    "columns": [
+      {
+        "name": "Id_factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "inactiva",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "id_cliente",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "nro_casa",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "fecha",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      },
+      {
+        "name": "vencido",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 7
+      },
+      {
+        "name": "vencido_ext",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 8
+      },
+      {
+        "name": "cuota_extra",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 9
+      },
+      {
+        "name": "cuota_admon",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 10
+      },
+      {
+        "name": "neto",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 11
+      },
+      {
+        "name": "ajuste",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 12
+      },
+      {
+        "name": "fecha_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 13
+      },
+      {
+        "name": "hora_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 14
+      }
+    ]
+  },
+  {
+    "table": "facturas1",
+    "columns": [
+      {
+        "name": "id_factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "inactiva",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "id_cliente",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "nro_casa",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "fecha",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      },
+      {
+        "name": "vencido",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 7
+      },
+      {
+        "name": "vencido_ext",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 8
+      },
+      {
+        "name": "cuota_extra",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 9
+      },
+      {
+        "name": "cuota_admon",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 10
+      },
+      {
+        "name": "neto",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 11
+      },
+      {
+        "name": "ajuste",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 12
+      },
+      {
+        "name": "fecha_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 13
+      },
+      {
+        "name": "hora_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 14
+      }
+    ]
+  },
+  {
+    "table": "inicial",
+    "columns": [
+      {
+        "name": "id_inicial",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "nro_casa",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "saldo_ini",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "cuota_ini",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      }
+    ]
+  },
+  {
+    "table": "recibos",
+    "columns": [
+      {
+        "name": "id_recibos",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "recibo",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "id_factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "id_cliente",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "nro_casa",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      },
+      {
+        "name": "fecha",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 7
+      },
+      {
+        "name": "pago",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 8
+      },
+      {
+        "name": "descuento",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 9
+      },
+      {
+        "name": "saldo",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 10
+      },
+      {
+        "name": "recibidoex",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 11
+      },
+      {
+        "name": "recibido",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 12
+      },
+      {
+        "name": "concepto",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 13
+      },
+      {
+        "name": "abonos_mes",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 14
+      },
+      {
+        "name": "fecha_cons",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 15
+      },
+      {
+        "name": "fecha_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 16
+      },
+      {
+        "name": "hora_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 17
+      }
+    ]
+  },
+  {
+    "table": "recibosOrig",
+    "columns": [
+      {
+        "name": "id_recibos",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "id_factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "factura",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "id_cliente",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "nro_casa",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "recibo",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      },
+      {
+        "name": "fecha",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 7
+      },
+      {
+        "name": "pago",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 8
+      },
+      {
+        "name": "recibidoex",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 9
+      },
+      {
+        "name": "recibido",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 10
+      },
+      {
+        "name": "descuento",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 11
+      },
+      {
+        "name": "saldo",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 12
+      },
+      {
+        "name": "abonos_mes",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 13
+      },
+      {
+        "name": "fecha_cons",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 14
+      },
+      {
+        "name": "concepto",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 15
+      },
+      {
+        "name": "fecha_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 16
+      },
+      {
+        "name": "hora_usu",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 17
+      }
+    ]
+  },
+  {
+    "table": "registro",
+    "columns": [
+      {
+        "name": "registro",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      }
+    ]
+  },
+  {
+    "table": "rutas",
+    "columns": [
+      {
+        "name": "id_rutas",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 1
+      },
+      {
+        "name": "rutas",
+        "type_code": 0,
+        "type_name": "TEXT",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 2
+      },
+      {
+        "name": "inicial",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 3
+      },
+      {
+        "name": "emp_ind",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 4
+      },
+      {
+        "name": "dependiente",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 5
+      },
+      {
+        "name": "plan",
+        "type_code": 0,
+        "type_name": "INTEGER",
+        "column_size": 0,
+        "nullable": true,
+        "ordinal_position": 6
+      }
+    ]
+  }
+]
